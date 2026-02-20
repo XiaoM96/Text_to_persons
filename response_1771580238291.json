@@ -1,0 +1,10 @@
+{
+  "persons": [
+    "Maryam Noory",
+    "Ida Arentz Taraldsen",
+    "Sandra Henriette Tonning",
+    "Mohammed ElSheikh",
+    "Frederik Dencker Wisborg"
+  ],
+  "message": "Persons extracted and saved to persons.json"
+}
